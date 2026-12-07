@@ -21,6 +21,6 @@ I've also worked with AWS S3, Lambda, Athena and BigQuery.
 
 Currently improving my SQL and Python skills and learning more about distributed data processing.
 
-I'm looking for data engineering internships and entry-level opportunities. Open to relocating to Bengaluru.
+I'm looking for data engineering internships and entry-level opportunities.
 
 [LinkedIn](https://www.linkedin.com/in/rahul-bogi/)
